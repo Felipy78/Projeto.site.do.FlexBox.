@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propiedades do CSS</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="superinfo-bg">
+        <div class="superinfo">
+            <p>Seg / Sex - 07:00 às 17:00</p>
+            <a href="tel:+55219999-9999">+55 14 9815-7562</a>
+            <p>Rua Frei Galvão, Jáu, SP</p>
+        </div>
+    </div>
+
+    <header class="menu-bg">
+        <div class="menu">
+            <div class="menu-logo">
+                <a href="#">CSS</a>
+            </div>
+
+            <nav class="menu-nav">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#preco">Preço</a></li>
+                    <li><a href="#qualidade">Qualidade</a></li>
+                </ul>
+            </nav>
+        </div>  
+    </header>
+
+    <h1 class="introducao">Novos valores e <br>Propriedades de CSS</h1>
+
+  <section class="sobre" id="sobre">
+    <div class="sobre-info">
+        <h1>Sobre</h1>
+        <p>É uma linguagem de estilo que formata a apresentação de documentos, sendo fundamental para definir a aparência visual de páginas da web feitas em HTML</p>
+        <p>Suas propriedades são regras que controlam características como cor de texto, fontes, tamanho, espaçamento, alinhamento e layout, separando a estrutura (HTML) do estilo (CSS)</p>
+    </div>
+    <div class="sobre-img">
+        <img src="./img/sobre2.jpg" alt="Sobre programação">
+    </div>
+</section>
+
+<section class="produtos" id="produtos">
+    <h1>Produtos</h1>
+
+    <div class="produtos-container">
+        <div class="produtos-item purple">
+            <h2>Ametista 🟣</h2>
+            <img src="./img/produtos1.jpg" alt="produtos1.jpg">
+        </div>
+
+        <div class="produtos-item pink">
+            <h2>Rubi ♦️</h2>
+            <img src="./img/produtos2.jpg" alt="produtos2.jpg">
+        </div>
+
+        <div class="produtos-item blue">
+            <h2>Diamante 💎</h2>
+            <img src="./img/produtos3.jpg" alt="produtos3.jpg">
+        </div>
+    </div>
+</section>
+
+<section class="preco" id="preco">
+    <div class="preco-item">
+        <h2> Ametista </h2>
+        <span><sup>R$</sup>29</span>
+        <ul>
+            <li>✓ Acesso básico aos conteúdos</li>
+            <li>✓ Atualizações mensais</li>
+            <li>✓ Suporte por e-mail</li>
+        </ul>
+        <a href="#">Assinar</a>
+    </div>
+
+    <div class="preco-item">
+    <h2> Rubi </h2>
+    <span><sup>R$</sup>59</span>
+    <ul>
+        <li>✓ Acesso completo</li>
+        <li>✓ Materiais exclusivos</li>
+        <li>✓ Suporte rápido</li>
+    </ul>
+    <a href="#">Assinar</a>
+</div>
+
+    <div class="preco-item">
+         <h2> Diamante</h2>
+        <span><sup>R$</sup>99</span>
+        <ul>
+            <li>✓ Acesso total e antecipado</li>
+            <li>✓ Downloads ilimitados</li>
+            <li>✓ Suporte 24h</li>
+            <li>✓ Bônus especial</li>
+        </ul>
+        <a href="#">Assinar</a>
+    </div>
+</section>
+
+    <section class="qualidade" id="qualidade">
+
+    <div class="qualidade-container">
+
+        <div class="qualidade-item">
+            <h2>Inteligente</h2>
+            <p>Oferece conteúdos essenciais apresentados de forma simples e organizada, ajudando você a aprender sem dificuldades.</p>
+        </div>
+        <div class="qualidade-item">
+            <h2>Compacto</h2>
+            <p>Estrutura otimizada e fácil de navegar, com materiais distribuídos de forma objetiva para economizar tempo.</p>
+        </div>
+        <div class="qualidade-item">
+            <h2>Econômico</h2>
+            <p>O plano mais completo sem custos adicionais, entregando o melhor custo-benefício possível.</p>
+        </div>
+        <div class="qualidade-item">
+            <h2>Transparente</h2>
+            <p>Mostra claramente todas as mudanças e recursos disponíveis, sem surpresas ou informações escondidas.</p>
+        </div>
+        <div class="qualidade-item">
+            <h2>Opaco</h2>
+            <p>Visual discreto, limpo e com foco total no conteúdo mais importante.</p>
+        </div>
+        <div class="qualidade-item">
+            <h2>Sustentável</h2>
+            <p>Consumo digital consciente, materiais duráveis e atualizações planejadas para reduzir impacto ambiental.</p>
+        </div>
+    </div>
+</section>
+
+    <section class="newsletter">
+        <div class="newsletter-info">
+            <h1>Newsletter</h1>
+            <p>assine e fique por dentro das novidades</p>
+        </div>
+        <form class="newsletter-form">
+            <input type="text" placeholder="Seu e-mail">
+            <button type="submit">Assinar</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>Felipy F Coutinho, 3 Semestre de GTI</p>
+    </footer>
+
+</body>
+</html>
